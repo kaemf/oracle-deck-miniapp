@@ -1,0 +1,23 @@
+# Dependencies
+node_modules/
+taroReact/node_modules/
+
+# Build output
+dist/
+
+# Environment & Secrets
+.env
+.env.*
+!.env.example
+certs/
+*.key
+*.crt
+*.pem
+
+# External heavy media (stored outside Git in private backup)
+media/*
+!media/README.md
+
+# Runtime / OS
+dump.rdb
+.DS_Store
